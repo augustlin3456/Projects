@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>August 的作品集</title>
+<meta name="claude:search" content="August 的個人作品集網站，介紹自製遊戲、瀏覽器擴充功能、桌面工具、模擬器與 3D 設計。首頁是四款可以直接在瀏覽器玩的遊戲，點圖就能開啟；下方列出其他作品的畫面與介紹。黃底、大張遊戲截圖。Portfolio, game developer showcase, project list with links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1626);--ink:light-dark(#1d1626,#fff);--soft:light-dark(#54495f,#cfc5da);--line:light-dark(#1d162633,#ffffff33);--sun:#ffd60a;--dark:#1d1626;--red:#d8262c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,h3{font-weight:900;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px)}
+a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+section .in{padding-block:clamp(44px,6vw,84px)}
+
+.top{background:var(--sun);color:var(--dark)}
+.top .in{max-width:none;padding-block:20px 0;display:grid;gap:18px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 32px}
+h1{font-size:clamp(34px,5.2vw,52px)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{min-height:44px;display:flex;align-items:center;font-weight:700}
+#play{display:flex;gap:8px;height:min(70svh,640px);margin-inline:calc(-1*max(16px,4vw))}
+#play a{position:relative;flex:1;overflow:hidden;color:#fff;text-decoration:none;background:var(--dark);transition:flex .45s cubic-bezier(.2,.8,.2,1)}
+#play a:hover,#play a:focus-visible{flex:2.1}#play a:focus-visible{outline-offset:-6px;outline-color:var(--sun)}
+#play img{position:absolute;inset:0;height:100%}
+#play div{position:absolute;inset:auto 0 0;padding:90px 20px 20px;background:linear-gradient(#1d162600,#1d1626ee 55%)}
+#play h2{font-size:clamp(25px,2.7vw,38px)}#play p{font-size:15px;margin-block:6px 12px}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;background:var(--sun);color:var(--dark);font-weight:900}
+#play small{display:block;font-size:13px;margin-top:8px;overflow-wrap:anywhere}
+@media(max-width:860px){#play{display:grid;grid-template-columns:1fr 1fr;height:auto}#play a{height:350px}}
+@media(max-width:520px){#play{grid-template-columns:1fr}#play a{height:290px}}
+
+#games ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 24px;margin-top:30px}
+#games li.big{grid-column:span 2}
+#games img{aspect-ratio:16/10}#games .big img{aspect-ratio:16/9}
+#games h3{font-size:23px;margin:14px 0 4px}
+@media(max-width:820px){#games li{grid-column:span 2}}@media(max-width:520px){#games li,#games li.big{grid-column:1/-1}}
+.kind{color:var(--soft);font-size:14px;margin-top:6px}
+
+#tools{background:var(--sun);color:var(--dark);--soft:#4a3d2a}
+#tools ul{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw;margin-top:30px}
+#tools li{display:grid;grid-template-columns:56px 1fr;align-content:start;gap:4px 18px;padding:18px 0;border-top:2px solid var(--dark)}
+#tools li img{width:56px;height:56px;object-fit:contain}#tools li.no{grid-template-columns:1fr}
+#tools h3,#more h3{font-size:20px}
+#tools li.pic{grid-row:span 3;grid-template-columns:1fr}#tools .pic img{width:100%;height:auto}.pic p{font-size:14px}
+@media(max-width:700px){#tools ul{grid-template-columns:1fr}#tools li.pic{grid-row:auto}}
+
+#more ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;margin-top:30px}
+#more li{border-top:2px solid var(--ink);padding-top:14px}
+@media(max-width:820px){#more ul{grid-template-columns:1fr 1fr}}@media(max-width:520px){#more ul{grid-template-columns:1fr}}
+
+footer{background:var(--dark);color:#fff}footer .in{padding-block:36px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
+footer a{display:inline-block;padding-block:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#play a{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="bar"><h1>August 做的遊戲和工具</h1>
+  <nav aria-label="頁面導覽"><a href="#play">現在就能玩</a><a href="#games">更多遊戲</a><a href="#tools">工具</a><a href="#more">模擬與設計</a></nav></div>
+  <div id="play"></div>
+</div></header>
+<main>
+<section id="games"><div class="in"><h2>更多遊戲</h2><p>這些還沒有公開網址，先看畫面。</p><ul id="glist"></ul></div></section>
+<section id="tools"><div class="in"><h2>擴充功能與桌面工具</h2><ul id="tlist"></ul></div></section>
+<section id="more"><div class="in"><h2>太空、模擬與 3D 設計</h2><ul id="mlist"></ul></div></section>
+</main>
+<footer><div class="in"><span>August 的作品集</span><a href="https://github.com/augustlin3456" target="_blank" rel="noopener">github.com/augustlin3456</a></div></footer>
+<script>
+{
+/* 新增作品：在下面的清單加一行。有公開網址就填 url，會自動出現連結。 */
+const play=[
+ {name:'長夜燈行',img:'longnight',pos:'50% 50%',text:'提著燈走過三片土地的動作 roguelite。手機、電腦都能玩，也有 Android 版。',url:'https://augustlin3456.github.io/LongNight/'},
+ {name:'死巷 DEAD END',img:'deadend',pos:'50% 50%',text:'瀏覽器裡的 3D 第一人稱射擊，可以連線，也能用訪客身分直接開始。',url:'https://dead-end-fps.web.app/'},
+ {name:'蜂擁戰線',img:'swarm',pos:'50% 50%',text:'3D 無人機空戰，1 到 8 人連線，人不夠由 AI 補位。',url:'https://swarm-front.web.app/'},
+ {name:'弈界協議',img:'chess',pos:'50% 45%',text:'帶二十張牌下西洋棋，牌會改寫棋盤。可以連線或單機練習。',url:'https://claude.ai/artifact/7kwZroaqBMJPnU8DX2fnsd',label:'claude.ai 公開頁面'}];
+const games=[
+ {big:1,name:'FishWorld 魚世界',img:'fishworld',kind:'Windows、macOS，Godot 與 Blender',text:'被一道光帶到無人海島，靠釣魚、建造和研究找到回家的門。收錄 223 種生物，有中、英、日三種語言和兩種結局。'},
+ {big:1,name:'蝕月魔典',img:'eclipse',kind:'瀏覽器 3D 動作遊戲',text:'月亮缺了一塊，藏在十二本會自己挑選主人的書裡。帶著魔典戰鬥，也能飛越整座城鎮。'},
+ {name:'魔法世界',img:'magic',kind:'Godot，多人連線',text:'把火、水、雷、重力等十種元素疊上魔法陣，自己組合出魔法。'},
+ {name:'塗鴉槍戰',img:'doodle',kind:'瀏覽器，連線對戰',text:'筆記本上的手繪槍戰，開房傳代碼給朋友，或單人打機器人。'},
+ {name:'FLY 復古飛行射擊',img:'fly',kind:'瀏覽器，支援手把',text:'像素風空戰，用後燃器加速，用翻滾閃開攻擊。'},
+ {name:'Gloaming Lake',img:'lake',kind:'瀏覽器釣魚遊戲',text:'湖邊的一整個日夜。四種稀有魚只在黃昏短短的時間上鉤。'}];
+const tools=[
+ {name:'潮汐養殖場',icon:'tide',kind:'Chrome 擴充功能遊戲',text:'放置型水產養殖。關掉視窗魚也會長大，還能配種出稀有顏色。'},
+ {name:'史萊姆魔法牧場',icon:'slime',kind:'Chrome 擴充功能',text:'在任何網頁底部養史萊姆：129 種史萊姆、163 種融合配方，還有回合制戰鬥。'},
+ {name:'截稿日軌道雷達',icon:'radaricon',kind:'Chrome 擴充功能',text:'把考試、比賽和專案期限放上雷達。在網頁按右鍵，就能掃出文字或圖片裡的日期。'},
+ {name:'HandPilot',kind:'Windows 程式',text:'用筆電鏡頭辨識手勢來控制電腦：移動游標、點擊、捲動、調音量，還能在空中寫字輸入。'},
+ {name:'DeskBuddy',kind:'Windows 程式',text:'住在桌面上的 AI 角色，會走動、跳上視窗、追游標，也能聊天和看懂目前的視窗。'},
+ {name:'點名與排課系統',kind:'Google 試算表',text:'在試算表上完成點名和排課，附安裝助手。'},
+ {name:'待辦蓋章',kind:'網頁',text:'完成一件待辦，就蓋一個章。'}];
+const more=[
+ {name:'星際拓荒',kind:'Godot 太空遊戲',text:'自己設計火箭、檢查、登船發射，從太空邊緣一路做到月球基地。'},
+ {name:'風箏工坊模擬器',kind:'互動教學',text:'選材料、裁支架、接合、裁帆，看兩支對角線怎麼決定風箏的形狀。'},
+ {name:'水生生態系 pH 模擬器',kind:'科學模擬',text:'模擬水中生態系十天內的 pH 變化。'},
+ {name:'RTC 火箭 3D 模型',kind:'3D 互動模型',text:'可以旋轉、透視和拆解，點零件看引擎與航電的名稱。'},
+ {name:'機械盔甲與頭盔',kind:'3D 設計',text:'電動開闔的全身盔甲，以及一頂原創造型的機械頭盔。'},
+ {name:'量化交易模擬系統',kind:'Python',text:'用公開行情和虛擬資金測試交易策略，不會真的下單。'}];
+const $=i=>document.getElementById(i),short=u=>u.replace('https://','').replace(/\/$/,'');
+const link=o=>o.url?`<a class="go" href="${o.url}" target="_blank" rel="noopener">開啟</a>`:'';
+const body=o=>`<h3>${o.name}</h3><p>${o.text}</p><p class="kind">${o.kind}</p>${link(o)}`;
+$('play').innerHTML=play.map(o=>`<a href="${o.url}" target="_blank" rel="noopener"><img src="img/${o.img}.jpg" alt="${o.name}的遊戲畫面" style="object-position:${o.pos}"><div><h2>${o.name}</h2><p>${o.text}</p><span class="go">開始玩</span><small>${o.label||short(o.url)}</small></div></a>`).join('');
+$('glist').innerHTML=games.map(o=>`<li${o.big?' class="big"':''}><img src="img/${o.img}.jpg" alt="${o.name}的畫面" loading="lazy">${body(o)}</li>`).join('');
+$('tlist').innerHTML='<li class="pic"><img src="img/radar.jpg" alt="截稿日軌道雷達的畫面，期限以光點顯示在圓形雷達上"><p>截稿日軌道雷達，畫面中是範例資料</p></li>'+tools.map(o=>`<li${o.icon?'':' class="no"'}>${o.icon?`<img src="img/${o.icon}.png" alt="">`:''}<div>${body(o)}</div></li>`).join('');
+$('mlist').innerHTML=more.map(o=>`<li>${body(o)}</li>`).join('');
+}
+</script>
+</body>
+</html>
